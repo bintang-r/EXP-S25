@@ -1,2 +1,7 @@
-./dist
-./test
+# Node modules
+node_modules/
+
+# Build output
+dist/
+out/
+build/
